@@ -1,6 +1,6 @@
 ---
 feishu_doc_token: GmUydRjMZoyl0GxmdGRc7PdCnOg
-feishu_synced_at: "2026-11-30T22:55:00.257Z"
+feishu_synced_at: "2026-12-01T11:35:14.351Z"
 feishu_wiki_token: C1snwEs4hiVZtNk1fZlcCfTEnRe
 title: feishu-sync-test
 ---
